@@ -2,11 +2,17 @@ I started of by creating the RDS Database using the AWS console(search up RDS on
 then I created a RDS database with the following configurations:
 
 Engine options: MySQL
+
 Edition: MySQL Community
+
 Version: MySQL(whatever is current)
+
 Templates: Free tier (that all you need for this)
+
 DB instance class: db.t2.micro
+
 DB instance identifier: (you can name it wordpress)
+
 Install Apache and Dependencies
 
 Connect to your Cloud Server webserver-01 and perform the following tasks:
